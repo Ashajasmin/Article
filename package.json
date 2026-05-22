@@ -1,0 +1,17 @@
+{
+  "name": "linkedin-newsletter-scraper",
+  "version": "1.0.0",
+  "description": "Scrapes LinkedIn newsletter articles to styled HTML and PDF.",
+  "main": "scrape.js",
+  "type": "module",
+  "scripts": {
+    "scrape": "node --max-old-space-size=4096 scrape.js",
+    "scrape:test": "node --max-old-space-size=4096 scrape.js 0 3 --force",
+    "scrape:all": "node --max-old-space-size=4096 scrape.js --force"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0-rc.12",
+    "playwright": "^1.49.0"
+  }
+}

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sizing a Battery Energy Storage System for Multi-Port Fast Charging Stations | LinkedIn</title>
+    <link rel="stylesheet" href="sub/article.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" width="34" height="34" fill="#0a66c2"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"></path></svg>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn-secondary">Join now</a>
+                <a href="#" class="btn-primary">Sign in</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="article-main">
+        <article class="article-container">
+            <figure class="cover-image-container">
+                <img class="cover-image" src="sub/cover_image.jpg" alt="Sizing a Battery Energy Storage System for Multi-Port Fast Charging Stations">
+            </figure>
+
+            <div class="article-content-wrapper">
+                <h1 class="article-title">Sizing a Battery Energy Storage System for Multi-Port Fast Charging Stations</h1>
+
+                <div class="author-section">
+                    <img src="sub/profile_image.jpg" alt="Neeraj Kumar Singal" class="author-avatar">
+                    <div class="author-info">
+                        <h2 class="author-name">Neeraj Kumar Singal</h2>
+                        <p class="author-headline">28,600 followers</p>
+                        <p class="article-date">Published Nov 13, 2025</p>
+                    </div>
+                    <button class="follow-btn">+ Follow</button>
+                </div>
+
+                <div class="article-body">
+<p>
+          <strong>Battery Energy Storage Systems (BESS)</strong> have become instrumental in addressing the operational and economic challenges of electric vehicle (EV) fast charging stations. Multi-port charging stations, which can serve multiple vehicles simultaneously with high power outputs ranging from hundreds of kilowatts to several megawatts, face significant financial and technical hurdles—particularly related to demand charges and grid infrastructure limitations. Proper BESS sizing is critical to maximize return on investment, reduce operating costs, and ensure reliable charging service delivery.
+        </p>
+
+<h3>Understanding the Business Case for BESS in Fast Charging</h3>
+
+<p>
+          Multi-port fast charging stations draw substantial power from the grid in concentrated bursts, creating two primary cost challenges: <strong>peak demand charges</strong> and <strong>grid infrastructure constraints</strong>. Utility demand charges—typically measured in $/kW per billing period—represent approximately 85% of operating costs for many fast-charging stations, even exceeding the cost of energy consumption itself. This financial structure makes these stations uneconomical in high-tariff regions without strategic intervention.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_1.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          BESS addresses this by operating as a <strong>peak shaving</strong> solution: it stores energy during off-peak periods when both electricity prices and charging demand are low, then discharges during peak hours to supplement grid supply. This strategy significantly reduces the peak demand registered with the utility, effectively "shaving" the demand profile and dramatically lowering monthly bills. Beyond cost reduction, BESS enables operators to expand charging capacity without costly grid infrastructure upgrades— 
+      <a href="https://nl.linkedin.com/school/tudelft/?trk=article-ssr-frontend-pulse_little-mention">Delft University of Technology</a>
+   research demonstrates that BESS can reduce required grid connection sizes by up to 80% in some scenarios.
+        </p>
+
+<h3>Key Dimensions of BESS Sizing</h3>
+
+<p>
+          Effective BESS sizing requires balancing two independent yet equally important parameters: <strong>power capacity</strong> and <strong>energy capacity</strong>.
+        </p>
+
+<p>
+          <strong>Power Capacity (MW/kW)</strong> defines the maximum instantaneous discharge rate—how quickly the system can release electricity. For fast charging applications, power capacity must be sufficient to supplement grid supply during simultaneous multi-vehicle charging events without exceeding the site's grid interconnection capacity.
+        </p>
+
+<p>
+          <strong>Energy Capacity (MWh/kWh)</strong> indicates the total amount of stored energy available before recharging is necessary. This parameter determines how long the BESS can maintain its power output. For a charging station with significant charging events throughout the day, energy capacity must account for multiple discharge cycles.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_2.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          The <strong>Energy-to-Power Ratio (E/P)</strong> expresses the relationship between these parameters. For example, a 2 MW/4 MWh system has an E/P ratio of 2 hours, meaning it can deliver its full 2 MW power output for 2 hours continuously before depletion. A 1 MW/4 MWh system with the same energy capacity can deliver 1 MW for 4 hours. This ratio directly influences both system cost and operational suitability.
+        </p>
+
+<h3>C-Rates and Supply Duration</h3>
+
+<p>
+          The <strong>C-rate</strong> characterizes how quickly a BESS charges or discharges relative to its capacity. A 1C rate means the battery fully charges or discharges in one hour. For a 100 kWh BESS at 1C, the system delivers 100 kW of power for exactly one hour.
+        </p>
+
+<p>
+          For fast charging applications demanding rapid energy delivery with short discharge cycles, BESS typically operates at high C-rates (1C to 2C or higher), meaning faster charging and discharge cycles but with shorter sustained output duration. Lower C-rates (0.5C, 0.25C) are suited for longer discharge periods with lower instantaneous power requirements.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_3.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          Supply duration is calculated simply: <strong>Duration (hours) = Energy Capacity (MWh) ÷ Rated Power (MW)</strong>. A practical example: with a 2 MW power rating and 3 MWh energy capacity, the system achieves a 1.5-hour supply duration, meaning the BESS can discharge at full 2 MW for 1.5 hours before complete depletion.
+        </p>
+
+<h3>Sizing Methodology: A Practical Framework</h3>
+
+<p>
+          Effective BESS sizing for multi-port fast charging stations follows a structured, multi-step approach:
+        </p>
+
+<p>
+          <strong>Step 1: Analyze Historical Load Profiles</strong>
+        </p>
+
+<p>
+          The foundation of proper sizing is understanding the actual charging patterns at your specific location. Collect hourly load data over a representative period (ideally 12+ months) capturing seasonal variations. For each hour, record: total energy consumed, simultaneous number of vehicles charging, and peak instantaneous power draw. This data reveals patterns such as morning peaking (for fleet depots), evening peaking (for retail destinations), or continuous mid-range loading (for highway rest stops).
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_4.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>Step 2: Define Grid Connection and Demand Charge Constraints</strong>
+        </p>
+
+<p>
+          Determine the maximum power your utility contract permits without incurring additional demand charges (the contractual "demand cap"). Many utility tariffs impose demand charges based on the highest 15-minute peak consumption during the billing cycle. BESS sizing should target reducing this peak to acceptable levels, typically 30-50% below unconstrained demand.
+        </p>
+
+<p>
+          <strong>Step 3: Calculate Optimal BESS Power Capacity</strong>
+        </p>
+
+<p>
+          The required power capacity equals the difference between peak charging demand and the site's contracted grid capacity. For a station with 500 kW peak demand and 200 kW contracted grid capacity, BESS power should be minimally 300 kW to bridge this gap during simultaneous multi-vehicle charging.
+        </p>
+
+<p>
+          However, optimization requires overlay analysis. Map hourly charging demand against grid capacity and utility tariff schedules. The BESS should discharge during high-tariff peak hours and charge during low-tariff off-peak hours. The power capacity must be sized to sustain all chargers during peak demand periods without exceeding grid limits.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_5.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>Step 4: Calculate Energy Capacity Requirements</strong>
+        </p>
+
+<p>
+          Energy capacity depends on discharge duration needs. Analyze how long the site experiences peak demand each day. If your charging station's peak demand period lasts 4-6 hours daily, energy capacity should support 4-6 hours of full-power discharge.
+        </p>
+
+<p>
+          Using the Delft optimization framework: for a four-port fast charging station with 26.58 kW per port (constant charging rate) operating with sparse, unpredictable charging patterns, optimal sizing was determined to be approximately <strong>46.5 kW power / 28.3 kWh energy</strong>, yielding an E/P ratio of approximately 0.6 hours. This relatively low ratio reflects fast charging's nature—short, intense discharge cycles rather than sustained multi-hour output.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_6.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          However, a more practical formula for sizing considers that BESS should supply supplemental power during the peak 2–3-hour window when most simultaneous charging occurs, suggesting: <strong>Energy Capacity (MWh) = Peak Power Deficit (MW) × Peak Duration (hours)</strong>. For a 300-kW deficit sustained for 3 hours, energy capacity should be minimally 900 kWh.
+        </p>
+
+<p>
+          <strong>Step 5: Account for Depth of Discharge and Usable Energy</strong>
+        </p>
+
+<p>
+          BESS specifications typically report installed capacity, but manufacturers recommend limiting discharge to a <strong>Depth of Discharge (DoD)</strong> percentage—usually 80-95% for lithium-ion systems—to protect battery longevity. Usable energy is calculated as: <strong>Usable Energy = Installed Capacity × DoD</strong>. A 100 kWh BESS with 80% DoD provides only 80 kWh of usable energy, so system sizing must account for this to ensure adequate available capacity.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_7.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>Step 6: Incorporate Round-Trip Efficiency Losses</strong>
+        </p>
+
+<p>
+          Real-world BESS experiences charging and discharging losses. Lithium-ion systems (LFP, NMC) typically achieve 85-95% round-trip efficiency, meaning a system charged with 100 kWh delivers approximately 85-95 kWh of usable output. Sizing calculations should deerate energy capacity by the inverse of efficiency: <strong>Effective Capacity = Rated Capacity ÷ Efficiency</strong>. For a 100-kWh system with 90% efficiency, account for only 90 kWh usable output.
+        </p>
+
+<h3>Multi-Objective Optimization Approach</h3>
+
+<p>
+          Given the complex interdependencies between power capacity, energy capacity, grid constraints, cost, and performance, research institutions employ <strong>genetic algorithms and mixed-integer linear programming</strong> to determine globally optimal sizing across multiple competing objectives. These optimization frameworks simultaneously minimize:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li>Demand charges (via peak shaving effectiveness)</li>
+    <li>BESS capital costs (favor smaller systems)</li>
+    <li>Charging delays or service degradation (favor larger power capacity)</li>
+    <li>Battery degradation costs (account for cycling stress)</li>
+
+      </ul>
+  
+        <p></p>
+
+<p>
+          The result is a <strong>Pareto frontier</strong> of sizing options, each offering different tradeoffs between upfront cost and operational benefits. Operators can select their preferred position along this frontier based on acceptable payback period and risk tolerance.
+        </p>
+
+<h3>Real-World Case Studies and Outcomes</h3>
+
+<p>
+          A comprehensive case study of a four-port DC fast charging station in Los Angeles revealed that optimal BESS sizing achieved a <strong>Return on Investment (ROI) of approximately $22,400 over 10 years</strong>, with payback in approximately 5-7 years. The optimal configuration was 46.5 kW/28.3 kWh BESS, generating annual cost savings of approximately $2,200-$3,000 through demand charge reduction alone.
+        </p>
+
+<p>
+          In Ontario, Canada, a smaller gas station implementing a 100 kWh BESS charged by a 10-kW solar PV array achieved <strong>annual savings of $23,966 with a 4-year payback period</strong>, demonstrating that smaller-scale deployments can achieve attractive economics. The system cost approximately $95,000, offsetting costs through reduced peak hour electricity rates.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_8.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          India-specific initiatives underscore market momentum. 
+      <a href="https://in.linkedin.com/company/exicomgroup?trk=article-ssr-frontend-pulse_little-mention">Exicom</a>
+   partnership with 
+      <a href="https://in.linkedin.com/company/chargezone?trk=article-ssr-frontend-pulse_little-mention">ChargeZone</a>
+   targets deployment of over 500 high-power EV charging stations integrated with renewable energy and BESS solutions across India's growing EV corridor network. These integrated systems leverage Exicom's Harmony Boost BESS solution to optimize energy consumption, reduce peak grid loads, and enable greener charging operations.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_9.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Practical Considerations for Indian Operators</h3>
+
+<p>
+          For BESS deployment at multi-port fast charging stations in India, several contextual factors merit specific attention:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Tariff Structure and Demand Charges</strong>: Indian utility tariffs vary significantly by state and distribution company. Many impose monthly demand charges of ₹500-1,500 per kW, making demand reduction highly economical. Time-of-Use (TOU) pricing, where peak-hour rates are 2-3x off-peak rates, further enhances BESS value through energy arbitrage.</li>
+    <li><strong>Grid Capacity Constraints</strong>: India's distribution infrastructure remains capacity-constrained in many corridors. Transformer and feeder capacities often limit fast charging deployment without expensive upgrades. BESS enables stations to operate within existing grid capacity, avoiding Rs. 20-50 lakh transformer upgrade costs.</li>
+    <li><strong>Renewable Integration</strong>: India's target of 500 GW renewable capacity by 2030 creates opportunities for co-locating solar PV with BESS-enabled charging stations, further reducing grid dependence and operational costs.</li>
+    <li><strong>Government Support</strong>: India's FAME II scheme provides subsidies for charging infrastructure deployment and may eventually extend to BESS support, improving ROI profiles.</li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_10.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Critical Design Parameters Summary</h3>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_11.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Financial Viability Assessment</h3>
+
+<p>
+          BESS economics depend critically on site-specific factors. High-ROI scenarios typically feature:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>High utility demand charges</strong> (&gt;₹1,000/kW monthly in India)</li>
+    <li><strong>Favorable TOU pricing spreads</strong> (&gt;3x ratio between peak and off-peak rates)</li>
+    <li><strong>High charging utilization rates</strong> (&gt;2,000 charging events monthly)</li>
+    <li><strong>Attractive BESS capital costs</strong> (&lt;₹50-70 lakh per MWh installed)</li>
+    <li><strong>Access to multiple revenue streams</strong> (demand charge reduction + grid services + renewable integration)</li>
+
+      </ul>
+  
+        <p></p>
+
+<p>
+          Conversely, sites with low demand charges, flat tariffs, and sparse utilization face challenging ROI horizons and may not justify BESS investment.
+        </p>
+
+<h3>Conclusion</h3>
+
+<p>
+          Sizing BESS for multi-port fast charging stations is a rigorous engineering and financial exercise requiring integration of load analysis, utility tariff optimization, equipment specifications, and lifecycle cost modeling. The optimal sizing emerges from balancing power and energy capacities to minimize demand charges while maintaining reliable service delivery. 
+        </p>
+
+<p>
+          As demonstrated through global case studies and emerging India-specific deployments, well-sized BESS systems deliver compelling returns through cost savings and operational resilience, while enabling operators to expand charging capacity without grid infrastructure upgrades. The convergence of falling BESS costs, rising electricity tariffs, and supportive government policies makes BESS-enabled multi-port charging stations an increasingly strategic investment for Indian operators targeting sustainable, profitable EV infrastructure deployment.
+        </p>
+
+<p>
+          <strong>______________________________________________________________________________</strong>
+        </p>
+
+<p>
+          <strong>For More Updates Follow Us</strong>
+        </p>
+
+<p>
+          <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwhatsapp%2Ecom%2Fchannel%2F0029VaAQVuiA89MpM5Qh3b0f&amp;urlhash=TVPf&amp;trk=article-ssr-frontend-pulse_little-text-block">WhatsApp</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Efacebook%2Ecom%2Fsemcouniversity&amp;urlhash=Mzff&amp;trk=article-ssr-frontend-pulse_little-text-block">Facebook</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Einstagram%2Ecom%2Fsemcouniversity%2F&amp;urlhash=AvQB&amp;trk=article-ssr-frontend-pulse_little-text-block">Instagram</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fx%2Ecom%2Fnksingal&amp;urlhash=1Afy&amp;trk=article-ssr-frontend-pulse_little-text-block">Twitter</a></strong> - <strong><a href="https://www.linkedin.com/in/nksingal/?trk=article-ssr-frontend-pulse_little-text-block">LinkedIn</a></strong> - <strong><a href="https://www.youtube.com/c/SemcoInfratechPvtLtd?trk=article-ssr-frontend-pulse_little-text-block">YouTube</a></strong>
+        </p>
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+</html>

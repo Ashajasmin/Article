@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Role of Energy Management System in BESS | LinkedIn</title>
+    <link rel="stylesheet" href="sub/article.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" width="34" height="34" fill="#0a66c2"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"></path></svg>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn-secondary">Join now</a>
+                <a href="#" class="btn-primary">Sign in</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="article-main">
+        <article class="article-container">
+            <figure class="cover-image-container">
+                <img class="cover-image" src="sub/cover_image.jpg" alt="The Role of Energy Management System in BESS">
+            </figure>
+
+            <div class="article-content-wrapper">
+                <h1 class="article-title">The Role of Energy Management System in BESS</h1>
+
+                <div class="author-section">
+                    <img src="sub/profile_image.jpg" alt="Neeraj Kumar Singal" class="author-avatar">
+                    <div class="author-info">
+                        <h2 class="author-name">Neeraj Kumar Singal</h2>
+                        <p class="author-headline">28,600 followers</p>
+                        <p class="article-date">Published Mar 24, 2026</p>
+                    </div>
+                    <button class="follow-btn">+ Follow</button>
+                </div>
+
+                <div class="article-body">
+<p>
+          The transition of the global energy infrastructure toward a decentralized, high-renewables model has necessitated a fundamental reimagining of energy storage assets. Once relegated to the periphery as simple emergency backup hardware, Battery Energy Storage Systems (BESS) are now recognized as sophisticated, grid-responsive, digital-to-chemical conversion engines. Central to this transformation is the Energy Management System (EMS), the supervisory control layer that serves as the brain and command center of the entire installation. 
+        </p>
+
+<p>
+          The role of the EMS begins long before a system is energized on-site. It is a foundational element in the manufacturing and production cycle, where it is integrated with subordinate controllers, flashed with specialized firmware, and used as the primary tool for calibrating and validating system performance during Factory Acceptance Testing (FAT).
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_1.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h2>
+            EMS Functional Requirements
+          </h2>
+
+<p>
+          The EMS function needs to meet the requirements for centralized monitoring and management of the entire energy storage power station. The EMS connects with the PCS, BMS, and auxiliary equipment (fire protection system, liquid cooling system, air conditioning system, dehumidifier, etc.), collects operating data from each subsystem, and uploads important information to the power grid dispatch center. At the same time, it receives commands from the dispatch center and, based on different operating modes, adopts corresponding optimization strategies to control the charging and discharging of the energy storage system.
+        </p>
+
+<p>
+          EMS responds to scheduling commands such as AGC and AVC; the coordinating controller jointly completes local functions such as primary frequency regulation and dynamic voltage regulation.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_2.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          The EMS should have a battery SOC balancing strategy and SOC hysteresis function to ensure the safe, stable and continuous operation of the energy storage power station.
+        </p>
+
+<p>
+          The EMS should have peak shaving and valley filling, AGC, AVC, tracking plan curve, primary frequency regulation, local voltage regulation and manual control modes.
+        </p>
+
+<p>
+          EMS has the ability to communicate with operation and maintenance platforms, new energy big data platforms, DCS (distributed control systems), and other SCADA systems.
+        </p>
+
+<h3>Relevant Standards for EMS System Development</h3>
+
+<p>
+          EMS development must adhere to relevant domestic and international standards, and the operating system should consider domestically developed operating systems. The database management system should include relational databases, real-time databases, and time-series databases. Communication protocols should adopt power system communication protocols such as IEC 61850 and IEC 60870-5-104. Data model design should refer to the IEC 61970 CIM Common Information Model standard, and the network should adopt the TCP/IP Common Model protocol; the UI should adopt the OpenGL 3D graphics standard.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_3.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>EMS should adhere to the principle of openness.</h3>
+
+<p>
+          EMS should have good online scalability in both software and hardware, and can be built, expanded, and upgraded gradually without affecting normal operation.
+        </p>
+
+<p>
+          Each functional module of the EMS system platform should provide a unified standard interface to support user and third-party application software program development and ensure integration with other systems.
+        </p>
+
+<p>
+          EMS should provide convenient development interfaces, algorithm interfaces, development specification interfaces, historical data&nbsp;interfaces,&nbsp;and real-time library interfaces, and the system data capacity should be able to be expanded at any time.
+        </p>
+
+<h2>
+            EMS System Architecture
+          </h2>
+
+<p>
+          The entire energy storage monitoring system adopts a three-layer architecture, namely the dispatch and control center layer, the energy storage station monitoring layer, and the energy storage basic unit layer.
+        </p>
+
+<p>
+          <strong>Dispatch and Control Center Layer: </strong>The centralized control center system adopts advanced technologies such as the Internet of Things for Energy, cloud computing, big data analysis, and artificial intelligence to realize functions such as centralized management and control, coordinated control, big data analysis, intelligent operation and maintenance, and panoramic display of decentralized energy storage power station equipment.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_4.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          The centralized control center system collects operational information from each energy storage station, enabling unified data storage and centralized monitoring. It comprehensively detects, compares, and analyzes information such as the operating status, fault information, power consumption information, power generation information, energy efficiency, and battery performance of the energy storage stations. It can also perform preventive maintenance of equipment and conduct full life-cycle management of the energy storage stations, significantly improving overall economic efficiency.
+        </p>
+
+<p>
+          Energy storage control centers can be applied in scenarios such as power plant control centers, power grid dispatch centers, user-side distributed energy storage station monitoring centers, and virtual power plants.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_5.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>Energy Storage Station Monitoring Layer: </strong>The monitoring layer of the energy storage station is divided into two data analysis platforms: EMS and BMS.
+        </p>
+
+<p>
+          <strong>EMS section: </strong>EMS is responsible for the data acquisition and monitoring of the entire energy storage station, as well as the multi-energy coordination and optimization management, and is the central hub of the energy storage station.
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Downward: </strong>Receive PCS information and upload important information to the dispatch system control center.</li>
+    <li><strong>Upward:&nbsp;</strong> Receive&nbsp;scheduling&nbsp;AGC&nbsp;and&nbsp;AVC instructions,&nbsp;and&nbsp;issue charging&nbsp;and discharging control instructions to PCS according to the control strategy.</li>
+    <li><strong>Coordinated Control: </strong>Directly collect voltage and frequency data from the grid connection point to provide emergency voltage support and rapid frequency response. (Primary Frequency Regulation).</li>
+    <li><strong>Telecommunication: </strong>The energy storage EMS communicates with the power grid dispatch center through telecontrol equipment and the existing vertical encryption and dispatch data network. The energy storage EMS and the booster station share two telecontrol devices. The EMS and the telecontrol equipment use dual-network redundant communication to ensure the reliability of the communication connection.</li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_6.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>BMS Data Analysis Platform</strong>
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li>Receive BMS information and upload the information to the centralized control center system.</li>
+    <li>Real-time monitoring of battery operating status, fault alarm, fault diagnosis, performance evaluation, etc.</li>
+    <li>Provide reference data for energy storage operation and maintenance.</li>
+    <li>Provide data support for optimizing EMS control strategies.</li>
+
+      </ul>
+  
+        <p></p>
+
+<p>
+          The BMS data analysis platform and the EMS data platform exchange data via a data bus. The BMS data analysis platform only transmits key data after analysis and diagnosis to the EMS. Based on the battery performance data evaluation results, the EMS continuously optimizes the control strategy to improve system safety, extend battery life, and enhance the economic efficiency of the energy storage power station.
+        </p>
+
+<h2>
+            Basic Energy Storage Unit Layer
+          </h2>
+
+<p>
+          Edge servers complete the data acquisition of PCS data, BMS data, and information access of auxiliary equipment such as fire protection and air conditioning. They apply cloud-edge collaborative artificial intelligence technology to achieve local data analysis, security early warning, and collaborative control.
+        </p>
+
+<p>
+          Communication hub, used to aggregate data links of the prefabricated battery compartment and realize connection with the monitoring layer.
+        </p>
+
+<p>
+          Environmental control system: used to collect real-time operating information of air conditioning, fire protection, temperature, access control, etc., and to take timely measures such as alarm, protection, and emergency braking.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_7.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h2>
+            EMS Hardware Components
+          </h2>
+
+<h3>Hardware Configuration Requirements for Energy Storage EMS System</h3>
+
+<p>
+          <strong>Redundancy Configuration:</strong> To improve system stability, large and medium-sized energy storage EMS generally adopt a configuration where the control network and data network are separate. Both the control network and data network use a primary/backup dual-network (commonly known as AB network) redundancy configuration. Critical equipment such as servers uses a dual-machine hot standby method.
+        </p>
+
+<p>
+          <strong>Energy Storage EMS Requires Communication with Clock System:</strong> The operation of an energy storage EMS requires a strictly accurate clock source. The system needs to be equipped with time synchronization equipment, such as astronomical clocks like BeiDou or GPS, or share a clock with the substation's secondary system for unified time synchronization across the entire station. The coordination controller (co-controller) requires B -code time synchronization.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_8.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h2>
+            Main Hardware Components of Energy Storage EMS
+          </h2>
+
+<p>
+          <strong>Communication Server (Front-end Communication Server): </strong>Used for data acquisition at the station control layer. The communication server is configured with dual-machine, dual-network redundancy, operating simultaneously and serving as backup for each other. The host equipment is arranged in a panel configuration in the central control room.
+        </p>
+
+<p>
+          <strong>Application Server:</strong> Serves as the central hub for data collection, processing, storage, and network management at the station control layer. The host computer is configured with dual-machine, dual-network redundancy, operating simultaneously and serving as hot standby for each other. The host computer equipment should ideally be arranged in a panel configuration within the central control room.
+        </p>
+
+<p>
+          <strong>Data Server:</strong> Historical data storage, used for data tracing and querying.
+        </p>
+
+<p>
+          <strong>Web Server: </strong>Generally, a firewall or physical isolation device is used to communicate with the energy storage EMS to obtain real-time and historical data and publish it externally via the web . The web server is usually deployed on the power plant owner's office and operation and maintenance network.
+        </p>
+
+<p>
+          <strong>Coordination Controller (Co-controller): </strong>The co-controller connects to the TV equipment in the substation. It directly collects voltage and power data from the main grid connection point and the energy storage grid connection point at high speed. It controls multiple PCSs to achieve primary frequency regulation and dynamic voltage regulation functions. The co-controller and EMS operate in parallel. Data communication occurs between the co-controller and EMS. According to priority, when the co-controller starts, it sends a co-controller start signal to the EMS. Upon receiving the signal, the EMS suspends control over the energy storage equipment and transfers control to the co-controller. When the co-controller completes control, it releases the system start signal, and control returns to the EMS. The co-controller equipment includes the main co-controller and the co-controller terminal.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_9.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          In addition, the coordinating controller can also allocate power according to the remaining chargeable and dischargeable current state of each battery system, so that the performance state of each battery compartment system is balanced.
+        </p>
+
+<p>
+          <strong>Communication Management Unit: </strong>An embedded communication device with multiple serial ports and multiple network ports. A communication management unit is required when the EMS and remote-control systems use serial communication.
+        </p>
+
+<p>
+          <strong>Network Equipment:</strong> Network switches and accessories. Network switches should ideally have a transmission rate of 1000 Mbit/s or higher and be equipped with both electrical and optical ports. The number of network ports should meet the application requirements of the power station while also satisfying security requirements. Managed switches are recommended for critical relay nodes.
+        </p>
+
+<p>
+          <strong>Communication Gateway: </strong>Employs an embedded computer to centrally collect and upload information from multiple devices, enabling mutual conversion between different protocols.
+        </p>
+
+<p>
+          <strong>Satellite Clock: </strong>Provides a precise clock source for the entire EMS system. It typically supports both BeiDou and GPS clock systems.
+        </p>
+
+<p>
+          <strong>UPS: </strong>Backup power supply, which generally provides stable power for more than 30 minutes.
+        </p>
+
+<p>
+          <strong>Remote Control Unit (RCU):</strong> Used for communication between energy storage power stations and the power grid dispatch center. It generally adopts the IEC 60870-5-104 power communication protocol. The RCU is configured in a dual-unit configuration.
+        </p>
+
+<p>
+          <strong>Vertical encryption device:</strong> used for communication between the moving device and the power grid dispatch center, and needs to meet the encryption requirements of the large power grid.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_10.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>Physical Isolation Device: </strong>The energy storage MES is located in the first security zone of the power grid. Information exchange between the energy storage EMS and other security zones requires a physical isolation device. This physical isolation device is a unidirectional data transmission device. Forward isolation is required when the energy storage EMS transmits information to other security zones; reverse isolation is required when other security zones send information to the energy storage EMS.
+        </p>
+
+<h3>EMS Integration in the Manufacturing and Assembly Value Chain</h3>
+
+<p>
+          The production of a utility-scale BESS is an intensive process that moves from the chemical refinement of battery cells to the integration of massive containerized systems. The EMS is a critical component of this value chain, particularly during the final assembly and system-level integration stages.
+        </p>
+
+<h3>Factory Floor Integration and Manufacturing Execution Systems</h3>
+
+<p>
+          In modern BESS assembly environments, individual cells are sorted based on their electrical characteristics and assembled into modules and racks. These racks are then installed into standardized steel containers, which also house the thermal management systems (HVAC or liquid cooling), fire suppression equipment, and the central control units. The EMS is typically hosted on a specialized controller, such as a high-performance PLC or an industrial edge computer, which must be physically and logically integrated into the container’s communication network.
+        </p>
+
+<h3>Precision Assembly and "Poka-Yoke" Mechanisms</h3>
+
+<p>
+          The EMS plays a role here by serving as the diagnostic hub during assembly. As subsystems are connected, the EMS can run automated communication checks to verify that every BMS module and PCS inverter is reachable and reporting accurate data. This real-time validation on the assembly line minimizes process variation and ensures that the final system is consistent and auditable—a key requirement for project bankability.
+        </p>
+
+<h3>Communication Protocol Configuration</h3>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_11.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          The EMS serves as the translator between these protocols, consolidating cell-level data into a unified format that can be easily analyzed by operators or autonomous trading algorithms.
+        </p>
+
+<h3>Use-Case Specific EMS Design in Production</h3>
+
+<p>
+          The intended application of a BESS has a profound impact on how the EMS is configured on the factory floor. A system designed for high-frequency trading in the Australian market requires vastly different control logic than a behind-the-meter system for a Mexican factory.
+        </p>
+
+<h3>High-Speed Applications: Frequency Regulation</h3>
+
+<p>
+          Frequency regulation is the primary defense mechanism of the power grid, requiring BESS to respond to imbalances between supply and demand within milliseconds. For these applications, the EMS must be designed with sub-second response capabilities. This requires:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Optimized Power-to-Energy Ratios:</strong> The system must be capable of discharging its entire capacity very quickly (e.g., a "0.5-hour" system).</li>
+    <li><strong>FFR and FCR-D Logic: </strong>The EMS must be programmed with Fast Frequency Response (FFR) and Frequency Containment Reserve (FCR) algorithms that allow it to act autonomously without waiting for a signal from the central utility SCADA.</li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_12.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Commercial and Industrial (C&amp;I) Applications: Peak Shaving</h3>
+
+<p>
+          For industrial facilities, the value of BESS lies in reducing electricity costs by shaving the demand peaks that drive up utility bills. In these settings, the EMS focuses on:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Load Leveling and Shifting: </strong>Charging during off-peak hours and discharging when the facility’s demand is highest.</li>
+    <li><strong>Zero Feed-In Compliance: </strong>Ensuring that the BESS never injects power back into the grid, if prohibited by local utility rules.</li>
+    <li><strong>Power Quality Smoothing:</strong> Protecting sensitive robotic and semiconductor manufacturing lines from voltage sags and frequency flickers.</li>
+
+      </ul>
+  
+        <p></p>
+
+<p>
+          In these C&amp;I scenarios, the EMS acts as a shield, providing a seamless transition to backup power during grid failures to prevent costly production line shutdowns.
+        </p>
+
+<h3>Vertical Integration vs. Agnostic Platforms</h3>
+
+<p>
+          
+      <a href="https://www.linkedin.com/company/tesla-motors?trk=article-ssr-frontend-pulse_little-mention">Tesla</a>
+   represents the pinnacle of vertical integration, designing and manufacturing the entire ecosystem of hardware (Megapack), firmware, and software (Autobidder, Powerhub). This unique seamless integration allows for superior performance, as the software is designed with a deep understanding of the battery physics down to the cell level.
+        </p>
+
+<p>
+          Conversely, providers like 
+      <a href="https://fi.linkedin.com/company/wartsila?trk=article-ssr-frontend-pulse_little-mention">Wärtsilä</a>
+   and 
+      <a href="https://www.linkedin.com/company/fluenceenergy?trk=article-ssr-frontend-pulse_little-mention">Fluence</a>
+   offer highly sophisticated but more hardware-agnostic EMS platforms, such as GEMS and Fluence OS. These platforms are designed to integrate with diverse battery and PCS manufacturers, allowing asset owners to maintain a consistent control and operations interface across a fleet of projects that may use different underlying hardware.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_13.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Lifecycle Management and Long-Term Health</h3>
+
+<p>
+          The role of the EMS does not end after production and commissioning. It is a vital tool for long-term asset management and warranty compliance.
+        </p>
+
+<h3>Warranty Adherence and Health Tracking</h3>
+
+<p>
+          Battery warranties are typically tied to specific operational limits, such as a maximum number of cycles per year or a cumulative energy throughput. The EMS acts as the black box that records every cycle, ensuring the operator stays within the terms of the Long-Term Service Agreement (LTSA).
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_14.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          If a battery begins to degrade faster than predicted, advanced BESS analytics integrated with the EMS can pinpoint the root cause—whether it is a faulty cooling system, an over-aggressive dispatch schedule, or an inherent cell defect that was missed during production. This visibility is essential for asset owners who need to plan for augmentation—the process of adding new battery modules to maintain the systems rated capacity as it ages.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_15.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Conclusions and Future Outlook</h3>
+
+<p>
+          As the industry moves toward greater use of artificial intelligence and Model Predictive Control, the EMS will become even more central to the production and operation of BESS. The convergence of hardware and software will continue to drive down the Levelized Cost of Storage (LCOS) while improving the safety and reliability of these critical assets. For manufacturers, the EMS is no longer just a control platform; it is the strategic heart of the system and the primary engine of long-term commercial value. The future of energy storage is not just about the batteries we build, but the intelligence we use to manage them.
+        </p>
+
+<p>
+          <strong>______________________________________________________________________________</strong>
+        </p>
+
+<p>
+          <strong>For More Updates Follow Us</strong>
+        </p>
+
+<p>
+          <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwhatsapp%2Ecom%2Fchannel%2F0029VaAQVuiA89MpM5Qh3b0f&amp;urlhash=TVPf&amp;trk=article-ssr-frontend-pulse_little-text-block">WhatsApp</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Efacebook%2Ecom%2Fsemcouniversity&amp;urlhash=Mzff&amp;trk=article-ssr-frontend-pulse_little-text-block">Facebook</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Einstagram%2Ecom%2Fsemcouniversity%2F&amp;urlhash=AvQB&amp;trk=article-ssr-frontend-pulse_little-text-block">Instagram</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fx%2Ecom%2Fnksingal&amp;urlhash=1Afy&amp;trk=article-ssr-frontend-pulse_little-text-block">Twitter</a></strong> - <strong><a href="https://www.linkedin.com/in/nksingal/?trk=article-ssr-frontend-pulse_little-text-block">LinkedIn</a></strong> - <strong><a href="https://www.youtube.com/c/SemcoInfratechPvtLtd?trk=article-ssr-frontend-pulse_little-text-block">YouTube</a></strong>
+        </p>
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+</html>

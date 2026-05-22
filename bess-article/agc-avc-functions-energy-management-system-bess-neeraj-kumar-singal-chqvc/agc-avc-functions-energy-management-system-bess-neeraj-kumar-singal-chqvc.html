@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGC and AVC Functions of Energy Management System in BESS | LinkedIn</title>
+    <link rel="stylesheet" href="sub/article.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" width="34" height="34" fill="#0a66c2"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"></path></svg>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn-secondary">Join now</a>
+                <a href="#" class="btn-primary">Sign in</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="article-main">
+        <article class="article-container">
+            <figure class="cover-image-container">
+                <img class="cover-image" src="sub/cover_image.jpg" alt="AGC and AVC Functions of Energy Management System in BESS">
+            </figure>
+
+            <div class="article-content-wrapper">
+                <h1 class="article-title">AGC and AVC Functions of Energy Management System in BESS</h1>
+
+                <div class="author-section">
+                    <img src="sub/profile_image.jpg" alt="Neeraj Kumar Singal" class="author-avatar">
+                    <div class="author-info">
+                        <h2 class="author-name">Neeraj Kumar Singal</h2>
+                        <p class="author-headline">28,598 followers</p>
+                        <p class="article-date">Published May 9, 2026</p>
+                    </div>
+                    <button class="follow-btn">+ Follow</button>
+                </div>
+
+                <div class="article-body">
+<p>
+          As India accelerates toward its ambitious renewable energy targets — with the Central Electricity Authority (CEA) estimating a requirement of approximately 336 GWh of energy storage capacity by 2029–30 — Battery Energy Storage Systems (BESS) are rapidly evolving from passive storage assets into active grid participants. Central to this transformation is the <strong>Energy Management System (EMS)</strong>, the intelligent "brain" of every BESS installation. Among the EMS's most critical advanced functions are <strong>Automatic Generation Control (AGC)</strong> and <strong>Automatic Voltage Control (AVC)</strong> — two complementary dispatch capabilities that enable BESS to actively support grid stability at a system level.
+        </p>
+
+<p>
+          This article provides a detailed technical explanation of AGC and AVC within the EMS architecture of a BESS, covering their objectives, control mechanisms, operating modes, performance benchmarks, and their growing importance in the Indian grid context.
+        </p>
+
+<h3>The EMS: Command Center of a BESS</h3>
+
+<p>
+          Before diving into AGC and AVC, it is important to understand where these functions sit within the BESS architecture. A modern BESS is built on three interconnected systems, often called the "3S" framework:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>BMS (Battery Management System):</strong> The battery's "bodyguard" — monitors cell voltage, temperature, SOC/SOH, and ensures safety boundaries.</li>
+    <li><strong>PCS (Power Conversion System):</strong> The "executor" — performs bidirectional AC/DC energy conversion with millisecond-level response.</li>
+    <li><strong>EMS (Energy Management System):</strong> The "brain and commander" — makes all high-level dispatch decisions, coordinating BMS and PCS toward grid and business objectives.</li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_1.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          The EMS collects real-time data from all subsystems and interfaces with the <strong>grid dispatch center</strong> via secure communication channels (typically IEC 60870-5-104 or IEC 61850 protocols). It translates top-level grid commands — including AGC and AVC instructions — into specific charging and discharging commands issued to each PCS unit. This hierarchical loop of <strong>"perception → decision → execution"</strong> forms the backbone of BESS grid services.
+        </p>
+
+<h3>EMS System Composition</h3>
+
+<p>
+          An EMS system is generally composed of four layers: device layer, communication layer, information layer, and application layer.
+        </p>
+
+<p>
+          <strong>Equipment layer: </strong>requires energy harvesting and conversion (PCS, BMS) as support; the equipment layer mainly includes energy storage battery cabinets, energy storage battery management system (BMS), energy storage converter (PCS), auxiliary control system (air conditioning, fire protection, temperature and humidity metering), smart meters, etc.
+        </p>
+
+<p>
+          <strong>Communication layer: </strong>mainly includes links, protocols, transmission, etc.; EMS communicates with the device layer mainly through RJ45 and RS485 bus connections. The main communication protocols include Modbus, IEC104, IEC61850, etc.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_2.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>Information layer: </strong>mainly includes caching middleware, database, and server. The database system is responsible for data processing and data storage, recording real-time data and important historical data, and providing historical information query.
+        </p>
+
+<p>
+          <strong>Application Layer:</strong> The presentation forms include APP, Web, etc., providing managers with a visual monitoring and operation interface. Specific functions include energy conversion decision-making, energy data transmission and acquisition, real-time monitoring and control, operation and maintenance management analysis, power/electricity visual analysis, remote real-time control, etc.
+        </p>
+
+<h3>AGC — Automatic Generation Control</h3>
+
+<h3>What is AGC?</h3>
+
+<p>
+          Automatic Generation Control (AGC) is a centralized, automated control technology designed to maintain <strong>grid frequency stability</strong> by continuously balancing active power supply and demand across the power system. The grid operates at a nominal frequency — 50 Hz in India — and any imbalance between generation and consumption causes this frequency to deviate. AGC corrects these deviations in real time.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_3.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          In the traditional power system hierarchy, frequency control operates at three levels:
+        </p>
+
+<p>
+          
+      </p><ol>
+        
+    <li><strong>Primary Control (seconds):</strong> Autonomous, local response from governor action or inverter droop, arresting the initial frequency excursion.</li>
+    <li><strong>Secondary Control (tens of seconds to minutes):</strong> Centralized AGC dispatches setpoint changes to resources, bringing the <strong>Area Control Error (ACE)</strong> back toward zero.</li>
+    <li><strong>Tertiary Control (minutes):</strong> Manual or automated dispatch of slower units for economic optimization.</li>
+
+      </ol>
+  
+        <p></p>
+
+<p>
+          BESS with EMS-based AGC primarily operates as a <strong>secondary control</strong> resource, though its sub-second power electronics response also enables effective primary control participation.
+        </p>
+
+<h3>The Area Control Error (ACE)</h3>
+
+<p>
+          The key error signal driving AGC is the <strong>Area Control Error (ACE)</strong>, which combines two components: the deviation of actual net power interchange from its scheduled value (tie-line error) and a frequency bias term proportional to the frequency deviation. A positive ACE indicates over-generation or excess exports — the AGC instructs generation reduction. A negative ACE signals under-generation — the AGC calls for increased output.
+        </p>
+
+<p>
+          In a BESS context, the EMS receives the ACE-derived setpoint command from the National/State/Regional Load Dispatch Center (NLDC/SLDC/RLDC) and translates it into charge or discharge commands for the PCS fleet, effectively making the BESS act as a fast, controllable generation resource.
+        </p>
+
+<h3>How AGC Works in a BESS</h3>
+
+<p>
+          The AGC control loop within a BESS EMS operates as follows:
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_4.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          
+      </p><ol>
+        
+    <li><strong>Frequency Monitoring:</strong> The EMS or the grid dispatch center continuously monitors real-time grid frequency at the Point of Interconnection (POI).</li>
+    <li><strong>Setpoint Reception:</strong> When frequency deviates beyond the deadband, the dispatch center transmits an <strong>active power setpoint</strong> or a raise/lower pulse to the BESS EMS via the dedicated Power Dispatch Data Network.</li>
+    <li><strong>Command Decomposition:</strong> The EMS decomposes the received AGC command into individual power commands for each PCS unit within the BESS station.</li>
+    <li><strong>PCS Execution:</strong> Each PCS executes the power command — charging absorbs active power (reduces net plant output), while discharging injects active power into the grid. PCS systems in modern BESS achieve <strong>power response times under 200 milliseconds</strong>.</li>
+    <li><strong>SOC-Aware Regulation:</strong> The EMS simultaneously tracks battery SOC across all clusters. It dynamically adjusts regulation coefficients to prevent overcharging or deep discharge, ensuring sustained AGC availability.</li>
+    <li><strong>SOC Recovery:</strong> After a regulation event, the EMS initiates an SOC recovery cycle to restore the battery to its optimal pre-event state, ensuring continuous AGC capability for subsequent dispatch cycles.</li>
+    <li><strong>Telemetry and Feedback:</strong> The EMS reports real-time power, SOC, and operational status back to the dispatch center for compliance verification and market settlement.</li>
+
+      </ol>
+  
+        <p></p>
+
+<h3>AGC Operating Modes in BESS EMS</h3>
+
+<p>
+          The EMS typically supports multiple AGC sub-modes:
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_5.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Key AGC Performance Benchmarks</h3>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_6.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>AGC and SOC Management</h3>
+
+<p>
+          A critical challenge unique to BESS in AGC service is <strong>State of Charge (SOC) management</strong>. Unlike a thermal generator with unlimited fuel supply, a BESS has finite energy capacity. The EMS must ensure the battery operates within safe SOC limits (typically 20%–90%) throughout the regulation cycle.
+        </p>
+
+<p>
+          The EMS achieves this through <strong>SOC hysteresis control</strong> and <strong>adaptive droop coefficients</strong> — when the SOC is low, regulation coefficients for discharge commands are reduced to protect the battery; when SOC is high, charging commands are moderated. Some advanced EMS platforms use <strong>virtual inertia control</strong> (response proportional to Rate of Change of Frequency — RoCoF) and <strong>virtual droop control</strong> (response proportional to frequency deviation) as complementary strategies to balance regulation precision with battery longevity.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_7.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>AVC — Automatic Voltage Control</h3>
+
+<h3>What is AVC?</h3>
+
+<p>
+          Automatic Voltage Control (AVC) is the counterpart to AGC — while AGC governs active power and frequency, AVC governs <strong>reactive power and grid voltage</strong>. The objective of AVC is to maintain bus voltages across the power system within safe and specified limits (typically ±5% of nominal) by controlling reactive power injection or absorption.
+        </p>
+
+<p>
+          In interconnected grids, voltage stability is closely linked to <strong>reactive power balance</strong>. Reactive power cannot be transmitted efficiently over long distances; it must be generated or absorbed locally. BESS, with their bidirectional power electronics (PCS), can generate or consume reactive power independently of active power — making them uniquely valuable for AVC services.
+        </p>
+
+<h3>How AVC Works in a BESS</h3>
+
+<p>
+          The AVC control loop within the BESS EMS functions as follows:
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_8.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          
+      </p><ol>
+        
+    <li><strong>Voltage Monitoring:</strong> The EMS directly measures voltage at the grid connection point (POI bus) in real time.</li>
+    <li><strong>Setpoint Reception:</strong> The grid dispatch center's EMS calculates total reactive power adjustments or voltage targets needed for system voltage stability and transmits a <strong>reactive power setpoint (MVAR) or a target voltage (kV)</strong> to the BESS EMS.</li>
+    <li><strong>Command Decomposition:</strong> The EMS distributes the reactive power command across PCS units, leveraging their four-quadrant inverter capability — generating reactive power (capacitive, +Q) to support low voltage, or absorbing reactive power (inductive, −Q) to suppress overvoltage.</li>
+    <li><strong>Auxiliary Device Coordination:</strong> If the BESS plant includes dedicated reactive compensation devices (SVG — Static Var Generator, or SVC — Static Var Compensator) or on-load tap-changing (OLTC) transformers, the EMS coordinates these alongside PCS for optimized reactive dispatch.</li>
+    <li><strong>Q-V Droop Control:</strong> Many EMS platforms implement a <strong>Q-V characteristic curve (droop control)</strong> — reactive power output adjusts proportionally to voltage deviation, with a deadband around the nominal voltage to prevent unnecessary switching.</li>
+    <li><strong>Feedback and Stabilization:</strong> The adjusted reactive power injection or absorption corrects the voltage deviation, and the EMS continuously refines its output to track the dispatch setpoint.</li>
+
+      </ol>
+  
+        <p></p>
+
+<h3>Q-V Characteristic in AVC</h3>
+
+<p>
+          The Q-V droop curve is the mathematical foundation of AVC response. It defines reactive power output (Q) as a function of measured voltage (V) at the POI:
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_9.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Deadband zone:</strong> No reactive adjustment when voltage is within nominal limits (e.g., 0.99–1.01 p.u.)</li>
+    <li><strong>Capacitive (Q &gt; 0) zone:</strong> When voltage drops below deadband lower limit, the BESS injects reactive power to support voltage recovery</li>
+    <li><strong>Inductive (Q &lt; 0) zone:</strong> When voltage rises above deadband upper limit, the BESS absorbs reactive power to suppress the overvoltage</li>
+
+      </ul>
+  
+        <p></p>
+
+<p>
+          This local, autonomous Q-V response allows the BESS to provide <strong>dynamic voltage support</strong> without waiting for a remote dispatch command — especially critical during rapid transient events such as faults, sudden load changes, or renewable generation steps.
+        </p>
+
+<h3>Key AVC Performance Benchmarks</h3>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_10.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>AGC vs. AVC: Core Differences</h3>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_11.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          Despite their differences, AGC and AVC are <strong>not independent</strong> — they work in tandem. Significant active power fluctuations (AGC events) can affect local voltage, requiring a simultaneous AVC response. Conversely, excessive reactive power draw from the inverter can slightly constrain available active power capacity due to inverter MVA limits. A well-designed BESS EMS coordinates both control loops to ensure neither compromises the other.
+        </p>
+
+<h3>Communication Architecture: How Dispatch Reaches the BESS EMS</h3>
+
+<p>
+          The reliability of AGC and AVC depends entirely on the communication infrastructure linking the grid dispatch center to the BESS EMS. The architecture typically includes:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Remote Control Unit (RCU):</strong> Configured in dual-unit redundancy, it handles all communication between the energy storage power station and the power grid dispatch center. It uses the <strong>IEC 60870-5-104</strong> protocol for power communication.</li>
+    <li><strong>Vertical Encryption Device:</strong> Ensures cybersecurity compliance for communication over the dispatch data network, meeting large grid encryption requirements.</li>
+    <li><strong>Dual-Network Redundant Communication:</strong> The EMS and the telecontrol equipment use dual-network redundancy (primary + backup) to guarantee communication reliability — a critical requirement for AGC/AVC services where a communication failure would cause loss of grid support.</li>
+    <li><strong>SCADA Integration:</strong> The EMS's SCADA module provides real-time data acquisition from all station subsystems and transmits key operational parameters (SOC, power, voltage, current, alarms) to the dispatch center.</li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_12.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>AGC and AVC in the Indian BESS Context</h3>
+
+<p>
+          India's evolving grid code and regulatory framework increasingly mandate AGC and AVC compliance for large BESS installations:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>CERC Ancillary Services Regulations (2022):</strong> Energy storage systems are eligible to provide <strong>Secondary Reserve Ancillary Services (SRAS)</strong> and <strong>Tertiary Reserve Ancillary Services (TRAS)</strong>, which are directly linked to AGC dispatch.</li>
+    <li><strong>AGC for Renewable Balancing:</strong> The Government of India has deployed AGC for balancing supply and demand to manage variability of renewable energy. Grid India has also proposed mandatory AGC capability for all new renewable energy and BESS projects.</li>
+    <li><strong>CEA Technical Standards (Amendment 2023):</strong> Renewable energy and BESS projects must demonstrate compliance with grid code requirements at the Point of Interconnection (POI), including reactive power capability across a 0.95–1.05 p.u. voltage range — a direct AVC requirement.</li>
+    <li><strong>BESS Scale-Up:</strong> CEA has estimated a requirement of 336 GWh of energy storage by 2029–30 and 411 GWh by 2031–32. At this scale, the AGC and AVC capabilities of BESS EMS will be indispensable for frequency and voltage security across the Indian grid.</li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_13.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Advanced EMS Features Enhancing AGC and AVC</h3>
+
+<p>
+          Modern BESS EMS platforms are incorporating intelligent features that take AGC and AVC performance beyond conventional reactive control:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>AI-Based Predictive Dispatch:</strong> Machine learning models predict frequency excursions and voltage events before they occur, allowing the BESS to pre-position its SOC and reactive power margin for faster, more effective response.</li>
+    <li><strong>Multi-Objective Coordinated Control:</strong> The EMS simultaneously manages AGC, AVC, primary frequency regulation, peak shaving, and reserve services — allocating resources across these competing demands in real time.</li>
+    <li><strong>Adaptive SOC-Based Regulation Coefficients:</strong> AGC participation factors are dynamically adjusted based on real-time SOC, preventing battery degradation during sustained regulation events.</li>
+    <li><strong>Virtual Power Plant (VPP) Integration:</strong> Advanced EMS platforms support VPP aggregation modules, enabling multiple distributed BESS assets to participate as a unified AGC/AVC resource in the ancillary services market.</li>
+
+      </ul>
+  
+        <p></p>
+
+<h3>Conclusion</h3>
+
+<p>
+          AGC and AVC are the most advanced and grid-critical functions of the BESS EMS. Together, they transform a battery bank into a <strong>dispatchable, grid-supporting power plant</strong> capable of maintaining both frequency and voltage stability in real time. AGC addresses active power balance and frequency regulation — responding within seconds to Area Control Error signals from the dispatch center. AVC addresses reactive power balance and voltage regulation — adjusting reactive output to maintain safe voltage levels at the POI.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_14.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          As India's renewable energy capacity expands and the grid increasingly depends on BESS for ancillary services, mastering the AGC and AVC capabilities of the EMS is no longer optional — it is a fundamental prerequisite for grid code compliance, market participation, and long-term revenue generation from energy storage assets. The performance of these two functions, underpinned by robust communication architecture, intelligent SOC management, and coordinated multi-mode control, will define the quality and value of every grid-scale BESS installation in the years ahead.
+        </p>
+
+<p>
+          <strong>______________________________________________________________________________</strong>
+        </p>
+
+<p>
+          <strong>For More Updates Follow Us</strong>
+        </p>
+
+<p>
+          <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwhatsapp%2Ecom%2Fchannel%2F0029VaAQVuiA89MpM5Qh3b0f&amp;urlhash=TVPf&amp;trk=article-ssr-frontend-pulse_little-text-block">WhatsApp</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Efacebook%2Ecom%2Fsemcouniversity&amp;urlhash=Mzff&amp;trk=article-ssr-frontend-pulse_little-text-block">Facebook</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Einstagram%2Ecom%2Fsemcouniversity%2F&amp;urlhash=AvQB&amp;trk=article-ssr-frontend-pulse_little-text-block">Instagram</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fx%2Ecom%2Fnksingal&amp;urlhash=1Afy&amp;trk=article-ssr-frontend-pulse_little-text-block">Twitter</a></strong> - <strong><a href="https://www.linkedin.com/in/nksingal/?trk=article-ssr-frontend-pulse_little-text-block">LinkedIn</a></strong> - <strong><a href="https://www.youtube.com/c/SemcoInfratechPvtLtd?trk=article-ssr-frontend-pulse_little-text-block">YouTube</a></strong>
+        </p>
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+</html>

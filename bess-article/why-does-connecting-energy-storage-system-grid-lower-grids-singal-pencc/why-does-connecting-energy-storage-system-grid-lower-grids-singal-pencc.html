@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why does Connecting an Energy Storage System to the Grid lower the Grid's Power Factor? | LinkedIn</title>
+    <link rel="stylesheet" href="sub/article.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" width="34" height="34" fill="#0a66c2"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"></path></svg>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn-secondary">Join now</a>
+                <a href="#" class="btn-primary">Sign in</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="article-main">
+        <article class="article-container">
+            <figure class="cover-image-container">
+                <img class="cover-image" src="sub/cover_image.jpg" alt="Why does Connecting an Energy Storage System to the Grid lower the Grid's Power Factor?">
+            </figure>
+
+            <div class="article-content-wrapper">
+                <h1 class="article-title">Why does Connecting an Energy Storage System to the Grid lower the Grid's Power Factor?</h1>
+
+                <div class="author-section">
+                    <img src="sub/profile_image.jpg" alt="Neeraj Kumar Singal" class="author-avatar">
+                    <div class="author-info">
+                        <h2 class="author-name">Neeraj Kumar Singal</h2>
+                        <p class="author-headline">28,600 followers</p>
+                        <p class="article-date">Published Apr 2, 2026</p>
+                    </div>
+                    <button class="follow-btn">+ Follow</button>
+                </div>
+
+                <div class="article-body">
+<p>
+          As Battery Energy Storage Systems (BESS) proliferate across industrial, commercial, and utility-scale installations, one operational challenge consistently surfaces: the act of grid-connecting an ESS can lower the grid's measured power factor (PF). While counterintuitive — since BESS can also be programmed to improve PF — the default behavior of most ESS configurations introduces reactive power imbalances, harmonic distortions, and active-reactive power mismatches that collectively depress PF at the metering point. 
+        </p>
+
+<p>
+          Understanding the root causes is essential for system designers, grid operators, and energy consumers to avoid economic penalties and ensure grid compliance.
+        </p>
+
+<h3>1. Power Factor: A Quick Primer</h3>
+
+<p>
+          Power factor is the ratio of <strong>active (real) power</strong> P to <strong>apparent power</strong> S:
+        </p>
+
+<p>
+          PF=P/S=cosϕ
+        </p>
+
+<p>
+          where ϕ is the phase angle between the voltage and current waveforms. The relationship between the three power components follows the <strong>power triangle</strong>:
+        </p>
+
+<p>
+          S2=P2+Q2S2=P2+Q2
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_1.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          Here, Q is <strong>reactive power</strong> (measured in VAR), which does no real work but sustains the electromagnetic fields in inductors and capacitors. The closer PF is to 1.0, the more efficiently the system uses its apparent capacity — less reactive power circulates needlessly in the network. A lower PF means more reactive power is flowing relative to real power, increasing line losses, causing voltage fluctuations, and triggering utility penalties.
+        </p>
+
+<p>
+          In modern power systems, two distinct PF metrics matter:
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_2.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Displacement Power Factor (DPF):</strong> Based only on the phase angle between the fundamental voltage and current — essentially cosϕ.</li>
+    <li><strong>True Power Factor (TPF):</strong> Accounts for both phase displacement and harmonic distortion. When harmonics are present, TPF &lt; DPF.</li>
+
+      </ul>
+  
+        <p></p>
+
+<p>
+          Energy storage systems can degrade both components simultaneously, making the problem multidimensional.
+        </p>
+
+<h3>Why ESS Introduces Reactive Power Complications</h3>
+
+<p>
+          Unlike a rotating synchronous generator — which naturally produces a sinusoidal voltage by the physics of electromagnetic induction — a BESS stores DC energy and must convert it to grid-quality AC through a <strong>Power Conversion System (PCS)</strong>, also called a bidirectional inverter. This power electronics interface is the origin of most PF-related issues. The PCS controls both active power (P) and reactive power (Q) independently, but without deliberate configuration, it can introduce significant reactive disturbances.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_3.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>The Core Reason Why Energy Storage Integration lowers the Power Factor</h3>
+
+<p>
+          Power factor is an important indicator for measuring the proportion of active power to total power in a power system. Power factor = P/S, where P is active power and S is apparent power. The decrease in power factor after the integration of energy storage systems is mainly related to the following factors:
+        </p>
+
+<h3>Reactive Power Characteristics of the PCS/Inverter</h3>
+
+<p>
+          The inverter connecting a BESS to the grid is built around <strong>IGBTs (Insulated Gate Bipolar Transistors)</strong> and other fast-switching semiconductor devices. Several PCS-level phenomena degrade PF:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Non-ideal switching transients:</strong> Switching devices such as IGBTs have transient reactive power demand during the commutation process, which may cause the PCS to inject or absorb reactive power into the grid.</li>
+    <li><strong>Constant active power mode: </strong>If the PCS adopts "constant active power control" without closed-loop regulation of reactive power, its power factor may deviate from 1. For example, when the system needs to respond quickly to active power fluctuations, the PCS may transiently absorb delayed reactive power due to current loop bandwidth limitations, resulting in a decrease in instantaneous power factor.</li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_4.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Harmonic Pollution from PWM Modulation: </strong>The PCS uses <strong>Pulse-Width Modulation (PWM)</strong> to synthesize the AC output from the DC battery voltage. PWM is highly efficient but produces harmonic currents — most characteristically the <strong>5th and 7th order harmonics</strong> (i.e., at 250 Hz and 350 Hz in a 50 Hz system). </li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_5.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Switching of operating modes for energy storage systems</h3>
+
+<p>
+          When energy storage systems switch between charging and discharging modes, reactive power fluctuations may occur.
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li><strong>Charging mode: </strong>The energy storage system is equivalent to an "inductive load" and may absorb lagging reactive power (especially in the early stage of battery charging, when the current is large and the phase lag is large).</li>
+    <li><strong>Discharge mode:</strong> If the PCS is not properly controlled, it may output reactive power ahead of the load (for example, when the battery is discharging, the converter may enter the capacitive operating region due to DC voltage fluctuations).</li>
+    <li><strong>Transient process:</strong> During mode switching, the phase-locked loop (PLL) of the PCS may lose lock due to grid voltage fluctuations, resulting in uncontrolled reactive current and temporarily lowering the power factor.</li>
+
+      </ul>
+  
+        <p></p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_6.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>The Active Power Offset Effect</h3>
+
+<p>
+          This cause is particularly relevant for industrial and commercial facilities that install ESS alongside solar PV. When the ESS (or combined PV+Storage system) discharges, it supplies active power to the facility's loads first. This reduces the active power drawn from the grid while leaving the reactive power requirement of inductive loads (motors, transformers, HVAC) fully supplied by the grid.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_7.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          The mathematics are straightforward. Before ESS installation, the utility supplies both P and Q, so the metered PF reflects the facility's true load characteristics. After ESS installation, if the ESS only provides P:
+        </p>
+
+<p>
+          
+      </p><ul>
+        
+    <li>P from the grid decreases significantly</li>
+    <li>Q from the grid remains essentially unchanged</li>
+    <li>Since PF=P/P2+Q2PF=P/P2+Q2, the ratio falls — and PF drops</li>
+
+      </ul>
+  
+        <p></p>
+
+<p>
+          This effect can be severe in facilities with large motor loads or other inductive equipment, because the reactive demand of those loads remains constant regardless of ESS operation.
+        </p>
+
+<h2>
+            Grid impedance and system resonance
+          </h2>
+
+<p>
+          When an energy storage system is connected to the distribution network, if the grid has inductive impedance (such as long lines or transformer leakage reactance), it may form an LC resonant circuit with the filter capacitor of the energy storage system.
+        </p>
+
+<p>
+          Resonance amplifies harmonic currents of a specific frequency, leading to a surge in reactive power and a deterioration in the power factor. When the output filter capacitor of an energy storage system resonates with the grid inductance at a certain harmonic frequency, the harmonic current may reach several times the rated current, significantly increasing the apparent power S.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_8.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h3>Multi-ESS Coordination Effects</h3>
+
+<p>
+          In large-scale energy storage power plants, multiple energy storage units (such as battery clusters) are connected to the grid in parallel, which may exacerbate power factor problems for the following reasons:
+        </p>
+
+<p>
+          <strong>Inconsistent parameters: </strong>The control parameters (such as PI regulator parameters and dead time) of each PCS are slightly different, which leads to uneven distribution of reactive current when connected in parallel and overload of some units.
+        </p>
+
+<p>
+          <strong>Circulating current problem: </strong>Circulating current may occur between parallel PCS due to differences in voltage phase or amplitude. The circulating current contains a large amount of reactive power, which further reduces the overall power factor of the system.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_9.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h2>
+            The Impact of Power Factor Deterioration
+          </h2>
+
+<p>
+          <strong>1.&nbsp;Increased grid losses: </strong>Reactive power leads to increased copper losses in transmission lines and transformers, reducing system efficiency.
+        </p>
+
+<p>
+          <strong>2.&nbsp;Decreased voltage stability:</strong> Lagging reactive power can cause the grid voltage to drop, especially at the end of the distribution network, which may affect the normal operation of other loads.
+        </p>
+
+<p>
+          <strong>3.&nbsp;Risk of electricity bill penalties: </strong>Most power grid companies have assessment requirements for the power factor on the user side (such as penalties for a power factor below 0.9). If the power factor does not meet the standards after energy storage is connected, it may increase operating costs.
+        </p>
+
+<p>
+          <strong>4. Shortened equipment lifespan: </strong>Harmonics and reactive currents can cause transformers, cables and other equipment to heat up more, accelerating insulation aging.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_10.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h2>
+            Solutions and Mitigation Strategies
+          </h2>
+
+<p>
+          To address the power factor issues caused by energy storage integration, a comprehensive strategy of "equipment improvement + control optimization + system coordination" can be adopted:
+        </p>
+
+<p>
+          <strong>Static VAR Generator (SVG)</strong>
+        </p>
+
+<p>
+          SVG generates the required reactive current in real time (lagging or leading) through a voltage source inverter, quickly compensating for the reactive power demand of the energy storage system (response time can reach the millisecond level). It has a wide dynamic adjustment range (-1 to +1 power factor) and can suppress harmonics at the same time, making it suitable for high power fluctuation scenarios (such as new energy distribution and storage systems).
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_11.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          The configuration method involves installing a centralized SVG at the grid connection point of the energy storage power station or integrating a distributed small-capacity SVG into each PCS module to achieve local reactive power compensation.
+        </p>
+
+<p>
+          <strong>Control optimization of the energy storage converter (PCS)</strong>
+        </p>
+
+<p>
+          Add a reactive power outer loop to the PCS control strategy. By detecting the grid connection point voltage and current, calculate the required reactive power reference value in real time, so that the PCS can actively output or absorb reactive power to maintain a power factor of 1.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_12.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>Hardware Design and Parameter Matching</strong>
+        </p>
+
+<p>
+          <strong>Optimize filter parameters:</strong> Design PCS filter parameters (such as inductance and capacitance values) based on the power grid impedance characteristics to avoid resonant frequencies;
+        </p>
+
+<p>
+          <strong>Select high power factor devices:</strong> Use wide bandgap semiconductor devices such as silicon carbide (SiC) and gallium nitride (GaN) to reduce switching losses and reactive power requirements;
+        </p>
+
+<p>
+          <strong>Distributed compensation for distributed energy storage: </strong>For distributed energy storage (such as user-side photovoltaic-storage systems), small reactive power compensation devices (such as thyristor switched capacitors, TSCs) can be installed locally in each energy storage unit to reduce the transmission of reactive power in the power grid.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_13.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>Smart Energy Manager for Dynamic PF Control</strong>
+        </p>
+
+<p>
+          A smart energy manager can continuously monitor the bus PF, calculate the required reactive power across all inverters in real time, and dispatch Q set-points to each PCS unit via communication protocols (e.g., RS485, Modbus). This approach leverages the existing inverter hardware without additional compensation hardware, minimizing capital expenditure — particularly attractive for systems where the PCS already has four-quadrant capability.
+        </p>
+
+<p>
+          <strong>"Seagull" Voltage-Power Droop Curve</strong>
+        </p>
+
+<p>
+          Research on the Willenhall ESS in the UK demonstrated that programming the BESS inverter with a <strong>"seagull" shaped P-Q droop curve</strong> — absorbing reactive power at high voltage export levels and injecting at low levels — can maintain near-neutral voltage and PF impact throughout the charge/discharge cycle. This strategy shapes inverter reactive behavior as a function of real power output, creating a self-correcting PF response without requiring external compensation hardware.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_14.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<h2>
+            Implementation Recommendations
+          </h2>
+
+<p>
+          1.&nbsp;Large-scale energy storage power stations should adopt a combined solution of "inverter reactive power control + SVG dynamic compensation + active filter harmonic mitigation".
+        </p>
+
+<p>
+          2.&nbsp;User-side energy storage systems (commercial and industrial energy storage) Prioritize inverter control strategy optimization (such as setting a fixed power factor) and use small capacitor banks for static reactive power compensation.
+        </p>
+
+<p>
+          3. In microgrid scenarios, adopt droop control + adaptive reactive power compensation, and dynamically adjust reactive power output according to local load characteristics to ensure that the power factor remains stable above 0.9 during off-grid operation.
+        </p>
+
+<h3>Conclusion</h3>
+
+<p>
+          The power factor reduction associated with ESS grid connection is not a single-cause problem but rather an interplay of <strong>inverter physics, control architecture, operational mode dynamics, and system-level reactive power accounting</strong>. At its heart, the issue stems from the fact that most ESS inverters default to dispatching only active power, leaving the grid to supply all reactive power — while simultaneously introducing harmonic distortions that inflate apparent power. The charging mode's inductive behavior and PLL transients during mode switching add further reactive disturbances.
+        </p>
+
+<p>
+          The good news is that modern BESS technology is fully capable of operating as a net PF-correcting asset — functioning as a STATCOM when idle and actively regulating reactive power during charge/discharge cycles. Achieving this requires deliberate engineering choices at the design stage: proper PCS control configuration, strategic grid connection point selection, and supplemental reactive compensation where needed. For energy storage system operators in India and globally, proactively addressing PF management is not just a grid code requirement — it is a prerequisite for realizing the full economic potential of the investment.
+        </p>
+
+    <figure class="inline-image-container" style="margin: 24px 0;">
+        <img src="sub/inline_image_15.jpg" alt="Article content" style="width: 100%; border-radius: 8px;">
+    </figure>
+
+<p>
+          <strong>______________________________________________________________________________</strong>
+        </p>
+
+<p>
+          <strong>For More Updates Follow Us</strong>
+        </p>
+
+<p>
+          <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwhatsapp%2Ecom%2Fchannel%2F0029VaAQVuiA89MpM5Qh3b0f&amp;urlhash=TVPf&amp;trk=article-ssr-frontend-pulse_little-text-block">WhatsApp</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Efacebook%2Ecom%2Fsemcouniversity&amp;urlhash=Mzff&amp;trk=article-ssr-frontend-pulse_little-text-block">Facebook</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Einstagram%2Ecom%2Fsemcouniversity%2F&amp;urlhash=AvQB&amp;trk=article-ssr-frontend-pulse_little-text-block">Instagram</a></strong> - <strong><a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fx%2Ecom%2Fnksingal&amp;urlhash=1Afy&amp;trk=article-ssr-frontend-pulse_little-text-block">Twitter</a></strong> - <strong><a href="https://www.linkedin.com/in/nksingal/?trk=article-ssr-frontend-pulse_little-text-block">LinkedIn</a></strong> - <strong><a href="https://www.youtube.com/c/SemcoInfratechPvtLtd?trk=article-ssr-frontend-pulse_little-text-block">YouTube</a></strong>
+        </p>
+
+<p>
+          <br>
+        </p>
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+</html>
